@@ -43,7 +43,7 @@ function SoftSkills() {
                 durablement les nouveaux réflexes relationnels et comportementaux.
               </p>
             </article>
-            <figure className="editorial-visual"><img src="/media/atelier-collectif.svg" alt="Illustration originale d'un atelier de formation collaborative autour d'une table" loading="lazy" width="900" height="620" /><figcaption>Communication et apprentissage collectif</figcaption></figure>
+            <figure className="editorial-visual"><img src="/media/atelier-collaboratif-bureau.webp" alt="Visuel illustratif d’un atelier collaboratif sur la communication professionnelle" loading="lazy" decoding="async" width="1200" height="900" onError={(event) => { event.currentTarget.onerror = null; event.currentTarget.src = "/media/atelier-collectif.svg"; }} /><figcaption>Communication et apprentissage collectif</figcaption></figure>
           </section>
 
           <h2>Trois thématiques de formation pour les équipes</h2>
