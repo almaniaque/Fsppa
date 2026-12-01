@@ -67,8 +67,8 @@ function SecuriteRoutiere() {
           <p>Les trajets réalisés dans le cadre du travail et les déplacements domicile-travail exposent les conducteurs à des risques variés. Une action de prévention permet d'aborder les distractions, la fatigue, les addictions et le temps de réaction à partir de situations concrètes.</p>
           <p>La démarche peut être adaptée à différents publics : salariés amenés à conduire, équipes encadrantes, collectivités ou conducteurs souhaitant actualiser leurs connaissances.</p>
           <section className="two-col visual-pair">
-            <figure className="editorial-visual"><img src="/media/route-prevention.svg" alt="Scène illustrée de circulation routière et prévention des risques" loading="lazy" width="900" height="620" /><figcaption>Anticipation et prévention des risques routiers</figcaption></figure>
-            <figure className="editorial-visual"><img src="/media/vigilance.svg" alt="Illustration pédagogique du conducteur, de son attention et de son temps de réaction" loading="lazy" width="900" height="620" /><figcaption>Vigilance, attention et conduite responsable</figcaption></figure>
+            <figure className="editorial-visual"><img src="/media/briefing-securite-routiere-sur-site.webp" alt="Visuel illustratif d’un briefing de sécurité routière avec des participants sur site" loading="lazy" decoding="async" width="1200" height="900" onError={(event) => { event.currentTarget.onerror = null; event.currentTarget.src = "/media/route-prevention.svg"; }} /><figcaption>Anticipation et prévention des risques routiers</figcaption></figure>
+            <figure className="editorial-visual"><img src="/media/lecon-conduite-plein-air.webp" alt="Visuel illustratif d’une leçon de conduite consacrée à la vigilance" loading="lazy" decoding="async" width="1200" height="900" onError={(event) => { event.currentTarget.onerror = null; event.currentTarget.src = "/media/vigilance.svg"; }} /><figcaption>Vigilance, attention et conduite responsable</figcaption></figure>
           </section>
         </section>
       </section>
