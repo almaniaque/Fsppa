@@ -19,7 +19,7 @@ function Home() {
               <CTAButton to="/securite-routiere" variant="secondary">Découvrir les formations</CTAButton>
             </p>
           </article>
-          <figure className="hero-visual"><img src="/media/route-prevention.svg" alt="Illustration originale d'une route de campagne, symbole de prévention et de mobilité" width="900" height="620" fetchPriority="high" /></figure>
+          <figure className="hero-visual"><img src="/media/formation-securite-routiere-entreprise.webp" alt="Visuel illustratif d’une formation à la sécurité routière en entreprise" width="1200" height="900" fetchPriority="high" decoding="async" onError={(event) => { event.currentTarget.onerror = null; event.currentTarget.src = "/media/route-prevention.svg"; }} /></figure>
         </section>
       </section>
 
